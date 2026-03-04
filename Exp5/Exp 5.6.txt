@@ -1,0 +1,7 @@
+# Exp 5.6 - Union of Sets
+
+a = {"x", "y"}
+b = {"y", "z"}
+u = a.union(b)
+print(a | b)
+print(u)

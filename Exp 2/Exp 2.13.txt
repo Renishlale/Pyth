@@ -1,0 +1,11 @@
+# Exp 2.13 - Nested if-else Example
+# An if statement inside another if or else block.
+
+num = 15
+if num > 0:
+    if num % 2 == 0:
+        print("Positive even number")
+    else:
+        print("Positive odd number")
+else:
+    print("Number is zero or negative")

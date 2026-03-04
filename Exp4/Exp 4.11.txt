@@ -1,0 +1,5 @@
+# Exp 4.11 - Tuple Comprehension (Using Generator)
+# Create a tuple of squares
+
+squares = tuple(x ** 2 for x in range(1, 6))
+print("Squares Tuple:", squares)

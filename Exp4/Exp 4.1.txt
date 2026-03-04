@@ -1,0 +1,24 @@
+# Exp 4.1 - Tuple Creation (Various Ways)
+
+empty_tuple = ()
+print("Empty Tuple:", empty_tuple)
+
+# Tuple with elements
+numbers = (10, 20, 30, 40)
+print("Numbers Tuple:", numbers)
+
+# Mixed data tuple
+mixed = (10, "Hello", 3.14, True)
+print("Mixed Tuple:", mixed)
+
+# Nested tuple
+nested = (1, 2, (3, 4, 5))
+print("Nested Tuple:", nested)
+
+# Tuple without parentheses
+implicit_tuple = 1, 2, 3, 4
+print("Tuple without parentheses:", implicit_tuple)
+
+# Single element tuple
+single = (10,)
+print("Single Element Tuple:", single)

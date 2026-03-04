@@ -1,0 +1,5 @@
+# Exp 4.9 - Convert List of Tuples into Dictionary
+
+pairs = [("a", 10), ("b", 20), ("c", 30)]
+dictionary = dict(pairs)
+print("Dictionary:", dictionary)

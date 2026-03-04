@@ -1,0 +1,10 @@
+# Exp 5.11 - Subset and Superset
+
+A = {1, 2}
+B = {1, 2, 3, 4}
+
+# A is subset of B
+print(A.issubset(B))
+
+# B is superset of A
+print(B.issuperset(A))

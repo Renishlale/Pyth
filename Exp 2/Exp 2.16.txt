@@ -1,0 +1,14 @@
+# Exp 2.16 - DSA Concept Example: Search Result
+# A conditional check while traversing a list.
+
+arr = [3, 8, 1, 9, 5]
+key = 9
+found = False
+for val in arr:
+    if val == key:
+        found = True
+        break
+if found:
+    print("Element Found")
+else:
+    print("Element Not Found")

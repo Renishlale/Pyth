@@ -1,0 +1,14 @@
+# Exp 4.7 - Find Maximum and Minimum Manually from a Tuple
+
+numbers = (15, 3, 8, 22, 5, 13)
+max_val = numbers[0]
+min_val = numbers[0]
+
+for n in numbers:
+    if n > max_val:
+        max_val = n
+    if n < min_val:
+        min_val = n
+
+print("Maximum:", max_val)
+print("Minimum:", min_val)

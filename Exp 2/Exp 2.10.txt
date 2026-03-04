@@ -1,0 +1,6 @@
+# Exp 2.10 - Simple if Statement
+# Executes a block only if the condition is true.
+
+num = 10
+if num > 0:
+    print("Positive number")

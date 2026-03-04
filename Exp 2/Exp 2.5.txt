@@ -1,0 +1,7 @@
+# Exp 2.5 - Reverse a String (Common DSA Task)
+
+string = "Python"
+reversed_str = ""
+for ch in string:
+    reversed_str = ch + reversed_str
+print("Reversed:", reversed_str)

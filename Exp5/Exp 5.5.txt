@@ -1,0 +1,6 @@
+# Exp 5.5 - Set add() and remove() Methods
+
+s = {"a", "b", "c"}
+s.add("d")
+s.remove("c")
+print(s)

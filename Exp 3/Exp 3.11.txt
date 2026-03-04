@@ -1,0 +1,12 @@
+Exp 2.11 - Tuple Mutability and Unpacking
+
+t1 = (1,2,3,4,[11,22]) t1[4][0] = 100 print(t1)
+
+t1 = (1,2,3,4,5,6,7) a, b, *c = t1 print(f”Original tuple: {t1}“)
+print(f”Unpacked variables: a={a}, b={b}, c={c}“)
+
+t2 = list(t1) print(t2) t2[1] = 12 print(t2) print(id(t2)) t2 =
+tuple(t2) print(t2) print(id(t2))
+
+my_list = [‘apple’, ‘banana’, ‘cherry’] f1, f2, f3 = my_list print(f”f1:
+{f1}, f2: {f2}, f3: {f3}“)

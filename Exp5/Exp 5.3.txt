@@ -1,0 +1,5 @@
+# Exp 5.3 - Lambda Returning Multiple Results (as Tuple)
+
+calc = lambda x, y: (x + y, x * y)
+res = calc(3, 4)
+print(res)

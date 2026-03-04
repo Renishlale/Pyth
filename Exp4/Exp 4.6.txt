@@ -1,0 +1,8 @@
+# Exp 4.6 - Tuple Unpacking and Variable Swapping
+
+a, b = 10, 20
+print("Before swapping:", a, b)
+
+# Swapping using tuple
+a, b = b, a
+print("After swapping:", a, b)

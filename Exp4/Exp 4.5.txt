@@ -1,0 +1,14 @@
+# Exp 4.5 - Converting Between Tuple and List
+
+# Convert tuple to list
+tuple_data = (1, 2, 3, 4)
+list_data = list(tuple_data)
+print("Tuple to List:", list_data)
+
+# Modify list
+list_data.append(5)
+print("Modified List:", list_data)
+
+# Convert back to tuple
+tuple_data = tuple(list_data)
+print("List back to Tuple:", tuple_data)

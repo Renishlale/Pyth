@@ -1,0 +1,9 @@
+# Exp 2.26 - Pass Statement Example
+# pass is a null statement — it does nothing.
+# Used as a placeholder when a statement is syntactically required but no action is needed yet.
+
+for letter in "PYTHON":
+    if letter == "H":
+        pass  # Placeholder — no action for 'H'
+        print("Pass block executed for letter:", letter)
+    print("Current letter:", letter)

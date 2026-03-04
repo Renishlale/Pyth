@@ -1,0 +1,6 @@
+# Exp 5.1 - Lambda Function Basics
+
+func = lambda x: "Positive" if x > 0 else "Negative" if x < 0 else "Zero"
+print(func(5))
+print(func(-3))
+print(func(0))

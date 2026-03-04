@@ -1,0 +1,7 @@
+Exp 1.1 - Arithmetic Operators
+
+X = 10 Y = 20
+
+print(‘x + y =’, X + Y) print(‘x - y =’, X - Y) print(‘x * y =’, X * Y)
+print(‘x / y =’, X / Y) print(‘x % y =’, X % Y) print(‘x // y =’, X //
+Y) print(‘x ** y =’, X ** Y)

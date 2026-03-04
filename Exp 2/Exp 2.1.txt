@@ -1,0 +1,6 @@
+# Exp 2.1 - Basic For Loop
+# Iterate through a list of numbers and print them.
+
+numbers = [1, 2, 3, 4, 5]
+for num in numbers:
+    print(num)

@@ -1,0 +1,7 @@
+# Exp 5.8 - Difference of Sets
+
+a = {1, 2, 3}
+b = {2, 3, 4}
+d = a.difference(b)
+print(a - b)
+print(d)

@@ -1,0 +1,14 @@
+# Exp 4.3 - Tuple Indexing and Slicing
+
+colors = ("red", "green", "blue", "yellow", "purple")
+
+# Indexing
+print("First element:", colors[0])
+print("Third element:", colors[2])
+print("Last element:", colors[-1])
+
+# Slicing
+print("Colors[0:3]:", colors[0:3])
+print("Colors[2:]:", colors[2:])
+print("Colors[:4]:", colors[:4])
+print("Colors[-3:]:", colors[-3:])

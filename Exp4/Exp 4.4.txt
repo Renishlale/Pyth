@@ -1,0 +1,9 @@
+# Exp 4.4 - Built-in Functions on Tuples (len, max, min, sum, sorted)
+
+nums = (15, 8, 22, 5, 13, 30)
+print("Tuple:", nums)
+print("Length:", len(nums))
+print("Maximum:", max(nums))
+print("Minimum:", min(nums))
+print("Sum:", sum(nums))
+print("Sorted (as list):", sorted(nums))

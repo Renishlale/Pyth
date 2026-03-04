@@ -1,0 +1,8 @@
+# Exp 5.12 - Membership Testing and Iteration in Sets
+
+# Membership test
+print(3 in {1, 2, 3})
+
+# Iterating through a set
+for item in {1, 2, 3}:
+    print(item)

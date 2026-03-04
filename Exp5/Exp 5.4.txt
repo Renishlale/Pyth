@@ -1,0 +1,13 @@
+# Exp 5.4 - Set Creation and Basic Properties
+
+s = {10, 50, 20}
+print(s)
+print(type(s))
+
+# Typecasting list to set
+s = set(["a", "b", "c"])
+print(s)
+
+# A set cannot have duplicate values
+s = {"Geeks", "for", "Geeks"}
+print(s)

@@ -1,0 +1,5 @@
+# Exp 4.8 - Nested Tuple Example
+
+data = (("Alice", 25), ("Bob", 30), ("Charlie", 28))
+for name, age in data:
+    print(f"Name: {name}, Age: {age}")

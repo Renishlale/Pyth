@@ -1,0 +1,8 @@
+# Exp 2.3 - Find Maximum Element (Array Traversal - DSA)
+
+arr = [12, 45, 23, 51, 19, 8]
+max_val = arr[0]
+for num in arr:
+    if num > max_val:
+        max_val = num
+print("Maximum Element:", max_val)

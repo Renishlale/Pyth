@@ -1,0 +1,6 @@
+# Exp 2.4 - Loop Through a Dictionary
+# Useful for problems involving key-value pairs (maps).
+
+student = {"name": "Mrunal", "age": 21, "marks": 92}
+for key, value in student.items():
+    print(key, ":", value)

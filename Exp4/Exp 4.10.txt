@@ -1,0 +1,7 @@
+# Exp 4.10 - Count Frequency of Each Element in a Tuple
+
+t = (1, 2, 3, 2, 4, 1, 2)
+frequency = {}
+for item in t:
+    frequency[item] = frequency.get(item, 0) + 1
+print("Element Frequency:", frequency)

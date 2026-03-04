@@ -1,0 +1,7 @@
+# Exp 5.7 - Intersection of Sets
+
+a = {1, 2, 3}
+b = {2, 3, 4}
+i = a.intersection(b)
+print(a & b)
+print(i)

@@ -1,0 +1,8 @@
+# Exp 2.22 - Alphabet Pattern
+
+ch = 65  # ASCII for 'A'
+for i in range(5):
+    for j in range(i + 1):
+        print(chr(ch), end=" ")
+        ch += 1
+    print()

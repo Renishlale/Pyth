@@ -1,0 +1,10 @@
+# Exp 2.7 - Linear Search (Fundamental DSA Algorithm)
+
+arr = [4, 7, 1, 9, 3]
+key = 9
+found = False
+for val in arr:
+    if val == key:
+        found = True
+        break
+print("Element Found!" if found else "Not Found")

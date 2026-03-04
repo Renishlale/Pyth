@@ -1,0 +1,14 @@
+# Exp 2.14 - DSA-Style Example: Find Largest of Three Numbers
+# Demonstrates nested conditional logic.
+
+a, b, c = 10, 25, 15
+if a > b:
+    if a > c:
+        print("Largest:", a)
+    else:
+        print("Largest:", c)
+else:
+    if b > c:
+        print("Largest:", b)
+    else:
+        print("Largest:", c)

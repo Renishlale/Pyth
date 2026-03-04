@@ -1,0 +1,5 @@
+Exp 2.3 - Creating Lists Using list()
+
+a = list((1, 2, 3, ‘apple’, 4.5)) print(a)
+
+b = list(“MIT”) print(b)

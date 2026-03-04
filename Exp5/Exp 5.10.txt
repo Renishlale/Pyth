@@ -1,0 +1,5 @@
+# Exp 5.10 - Clearing a Set
+
+s = {1, 2, 3}
+s.clear()
+print(s)

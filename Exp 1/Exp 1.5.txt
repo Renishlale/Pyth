@@ -1,0 +1,17 @@
+Exp 1.5 - Membership Operators
+
+a = 10 b = 7 lst = [1,2,3,4,5,6,7,8,9]
+
+if a in lst: print(“a is presented in the list”) else: print(“a is not
+presented in the list”)
+
+if b in lst: print(“b is presented in the list”) else: print(“b is not
+presented in the list”)
+
+x = 23 y = 20 lst2 = [10, 15, 20, 30, 35, 40, 45, 50]
+
+if x not in lst2: print(“x is not available in the list”) else: print(“x
+is available in the given list”)
+
+if y not in lst2: print(“y is not available in the list”) else: print(“y
+is available in the given list”)

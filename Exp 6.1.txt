@@ -1,0 +1,3 @@
+data = {“name”: “Jake”, “age”: 22} print(data)
+
+d2 = dict(a=“Geeks”, b=“for”, c=“Geeks”) print(d2)
